@@ -1,0 +1,10 @@
+# DNS/IP Analyzer Requirements
+# Install with: pip install -r requirements.txt
+
+pandas>=1.3.0
+openpyxl>=3.0.9
+ipaddress>=1.0.23
+
+# Optional but recommended for better performance
+# python-nmap>=0.7.1  # Uncomment if you want to use nmap for port scanning
+# requests>=2.25.1    # For additional HTTP checks

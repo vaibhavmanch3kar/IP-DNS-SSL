@@ -1,0 +1,32 @@
+# DNS/IP Analysis Input File
+# Lines starting with # are comments and will be ignored
+# Enter one IP address or domain name per line
+
+# Popular websites for testing
+google.com
+microsoft.com
+github.com
+stackoverflow.com
+
+# Public DNS servers
+8.8.8.8
+8.8.4.4
+1.1.1.1
+1.0.0.1
+208.67.222.222
+208.67.220.220
+
+# Common local network addresses (modify as needed)
+192.168.1.1
+192.168.1.254
+
+# Corporate/Enterprise services (examples)
+outlook.com
+office365.com
+aws.amazon.com
+azure.microsoft.com
+
+# Security and SSL testing
+https://badssl.com
+https://expired.badssl.com
+https://self-signed.badssl.com
